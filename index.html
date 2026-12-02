@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Zimu Xie · Data Science &amp; Big Data Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot" aria-hidden="true"></div>
+
+  <main class="shell">
+    <!-- Left Sticky vCard Sidebar (Template #1 Layout) -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <figure class="avatar-box">
+          <img src="assets/avatar.jpg" alt="Zimu Xie Q-version avatar" width="132" height="132">
+          <span class="status-dot" title="Active Student · XJTLU"></span>
+        </figure>
+
+        <div class="identity">
+          <h1 class="name">Zimu Xie</h1>
+          <p class="handle">@Zimu.Xie</p>
+          <span class="role-pill">Data Science &amp; Big Data</span>
+        </div>
+
+        <button class="more-btn" id="moreBtn" type="button" aria-expanded="false">
+          <span>Contacts</span>
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+            <polyline points="6 9 12 15 18 9"></polyline>
+          </svg>
+        </button>
+      </div>
+
+      <div class="sidebar-details" id="sidebarDetails">
+        <div class="divider"></div>
+
+        <ul class="info-list">
+          <li class="info-item">
+            <div class="icon-tile tone-apricot">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="4" width="20" height="16" rx="3"></rect>
+                <path d="m22 7-10 6L2 7"></path>
+              </svg>
+            </div>
+            <div class="info-meta">
+              <span class="info-label">Email</span>
+              <button type="button" class="copy-email" id="copyEmailBtn" title="Click to copy email">
+                hvycrdj@163.com
+              </button>
+            </div>
+          </li>
+
+          <li class="info-item">
+            <div class="icon-tile tone-teal">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                <path d="M6 12v5c0 2 3 3 6 3s6-1 6-3v-5"></path>
+              </svg>
+            </div>
+            <div class="info-meta">
+              <span class="info-label">University</span>
+              <span class="info-val">XJTLU · Year 3</span>
+            </div>
+          </li>
+
+          <li class="info-item">
+            <div class="icon-tile tone-saffron">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1.5"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1.5"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1.5"></rect>
+              </svg>
+            </div>
+            <div class="info-meta">
+              <span class="info-label">Academy</span>
+              <span class="info-val">Academy of AIAT</span>
+            </div>
+          </li>
+
+          <li class="info-item">
+            <div class="icon-tile tone-coral">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+            </div>
+            <div class="info-meta">
+              <span class="info-label">Location</span>
+              <span class="info-val">Taicang, Suzhou, CN</span>
+            </div>
+          </li>
+        </ul>
+
+        <div class="divider"></div>
+
+        <div class="social-row">
+          <a href="mailto:hvycrdj@163.com" class="social-chip" aria-label="Send Email" title="Email">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+          <a href="#projects" class="social-chip jump-tab" data-target="projects" aria-label="View Projects" title="Projects">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+          </a>
+          <button type="button" class="social-chip" id="themeBtn" aria-label="Toggle warm dark mode" title="Switch Theme">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Right Multi-Tab Dashboard Panel (Template #1 Navigation + Template #3 Bento Cards) -->
+    <div class="panel">
+      <nav class="tabbar" aria-label="Page Sections">
+        <button type="button" class="tab-btn active" data-tab="about">About</button>
+        <button type="button" class="tab-btn" data-tab="resume">Resume</button>
+        <button type="button" class="tab-btn" data-tab="projects">Projects</button>
+        <button type="button" class="tab-btn" data-tab="contact">Contact</button>
+      </nav>
+
+      <!-- TAB 1: ABOUT -->
+      <article class="page active" data-page="about">
+        <header class="page-head">
+          <span class="eyebrow">Hello, I'm Zimu 👋</span>
+          <h2 class="page-title">About Me</h2>
+        </header>
+
+        <div class="intro-bento">
+          <div class="intro-copy">
+            <p>
+              I am a third-year undergraduate majoring in <strong>Data Science and Big Data Technology</strong> at
+              <strong>Xi'an Jiaotong-Liverpool University (XJTLU)</strong>, Entrepreneur College (Taicang), Academy of
+              Artificial Intelligence and Advanced Technology.
+            </p>
+            <p>
+              I enjoy working across the full stack of data systems — from low-level TCP/UDP socket transport and packet
+              telemetry to distributed MapReduce &amp; Apache Spark clusters and machine learning workflows.
+            </p>
+          </div>
+          <div class="stat-stack">
+            <div class="mini-stat tone-saffron">
+              <strong>BEng</strong>
+              <span>Data Science &amp; Big Data</span>
+            </div>
+            <div class="mini-stat tone-teal">
+              <strong>Spark 3.5</strong>
+              <span>Distributed &amp; MLlib Stack</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">What I Work On</h3>
+        <div class="bento-grid">
+          <div class="bento-card card-teal">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                <path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"></path>
+              </svg>
+            </div>
+            <div>
+              <h4>Distributed Big Data</h4>
+              <p>Designing parallel batch and in-memory pipelines with Hadoop MapReduce, HDFS, and Apache Spark RDDs/SQL.</p>
+            </div>
+          </div>
+
+          <div class="bento-card card-apricot">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 3v18h18"></path>
+                <path d="m19 9-5 5-4-4-3 3"></path>
+              </svg>
+            </div>
+            <div>
+              <h4>Machine Learning Pipelines</h4>
+              <p>Feature scaling, PCA exploration, tree ensembles, and multi-class evaluation using Spark MLlib &amp; scikit-learn.</p>
+            </div>
+          </div>
+
+          <div class="bento-card card-saffron">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="2" y1="12" x2="22" y2="12"></line>
+                <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+              </svg>
+            </div>
+            <div>
+              <h4>Networking &amp; Socket Systems</h4>
+              <p>Building custom TCP/UDP streaming applications in Python and diagnosing packet behavior in Wireshark.</p>
+            </div>
+          </div>
+
+          <div class="bento-card card-coral">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+                <line x1="8" y1="21" x2="16" y2="21"></line>
+                <line x1="12" y1="17" x2="12" y2="21"></line>
+              </svg>
+            </div>
+            <div>
+              <h4>Data Visualization</h4>
+              <p>Turning benchmark logs, packet traces, and confusion matrices into crisp, readable analytical charts.</p>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="sub-heading">Core Toolbox</h3>
+        <div class="tag-wall">
+          <span class="tool-tag">Python 3</span>
+          <span class="tool-tag">Apache Spark</span>
+          <span class="tool-tag">PySpark MLlib</span>
+          <span class="tool-tag">Hadoop 3.5 &amp; HDFS</span>
+          <span class="tool-tag">Java</span>
+          <span class="tool-tag">SQL</span>
+          <span class="tool-tag">Socket API</span>
+          <span class="tool-tag">Wireshark / tshark</span>
+          <span class="tool-tag">OpenCV</span>
+          <span class="tool-tag">NumPy &amp; Matplotlib</span>
+          <span class="tool-tag">Ubuntu Linux</span>
+          <span class="tool-tag">Git &amp; GitHub Pages</span>
+        </div>
+      </article>
+
+      <!-- TAB 2: RESUME -->
+      <article class="page" data-page="resume">
+        <header class="page-head">
+          <span class="eyebrow">Academic Background</span>
+          <h2 class="page-title">Resume</h2>
+        </header>
+
+        <section class="timeline-block">
+          <div class="block-title">
+            <div class="icon-tile tone-teal">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"></path>
+              </svg>
+            </div>
+            <h3>Education</h3>
+          </div>
+
+          <ol class="timeline">
+            <li class="timeline-item">
+              <div class="tl-head">
+                <h4>Xi'an Jiaotong-Liverpool University (XJTLU)</h4>
+                <span class="tl-badge">2024 — Present</span>
+              </div>
+              <p class="tl-role">BEng in Data Science and Big Data Technology · Entrepreneur College (Taicang)</p>
+              <p class="tl-desc">
+                Undergraduate student in the Academy of Artificial Intelligence and Advanced Technology (AIAT), focusing
+                on distributed computing architectures, statistical machine learning, and data engineering.
+              </p>
+            </li>
+
+            <li class="timeline-item">
+              <div class="tl-head">
+                <h4>CSI205TC · Networking &amp; Distributed Computing</h4>
+                <span class="tl-badge">Autumn 2026</span>
+              </div>
+              <p class="tl-role">Core Year-3 Technical Module</p>
+              <p class="tl-desc">
+                Hands-on labs covering the 5-layer Internet protocol stack, Python TCP/UDP socket video streaming,
+                subnetting &amp; ARP inspection, HDFS cluster configuration, Hadoop MapReduce, PySpark RDDs, and PageRank.
+              </p>
+            </li>
+          </ol>
+        </section>
+
+        <section class="timeline-block">
+          <div class="block-title">
+            <div class="icon-tile tone-apricot">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+              </svg>
+            </div>
+            <h3>Technical Proficiency</h3>
+          </div>
+
+          <div class="skills-box">
+            <div class="skill-row">
+              <div class="skill-top">
+                <span>Python &amp; Data Manipulation (NumPy / Pandas)</span>
+                <strong>90%</strong>
+              </div>
+              <div class="skill-track"><div class="skill-fill bar-teal" data-width="90%"></div></div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-top">
+                <span>Distributed Computing (Apache Spark / Hadoop MapReduce)</span>
+                <strong>86%</strong>
+              </div>
+              <div class="skill-track"><div class="skill-fill bar-apricot" data-width="86%"></div></div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-top">
+                <span>Machine Learning Workflows (Spark MLlib / scikit-learn)</span>
+                <strong>85%</strong>
+              </div>
+              <div class="skill-track"><div class="skill-fill bar-coral" data-width="85%"></div></div>
+            </div>
+
+            <div class="skill-row">
+              <div class="skill-top">
+                <span>Computer Networks &amp; Packet Analysis (Socket / Wireshark)</span>
+                <strong>82%</strong>
+              </div>
+              <div class="skill-track"><div class="skill-fill bar-saffron" data-width="82%"></div></div>
+            </div>
+          </div>
+        </section>
+      </article>
+
+      <!-- TAB 3: PROJECTS -->
+      <article class="page" data-page="projects">
+        <header class="page-head">
+          <span class="eyebrow">Selected Work</span>
+          <h2 class="page-title">Projects</h2>
+        </header>
+
+        <div class="filter-bar" role="group" aria-label="Filter projects">
+          <button type="button" class="filter-pill active" data-filter="all">All</button>
+          <button type="button" class="filter-pill" data-filter="network">Networking</button>
+          <button type="button" class="filter-pill" data-filter="bigdata">Big Data</button>
+          <button type="button" class="filter-pill" data-filter="ml">Machine Learning</button>
+        </div>
+
+        <div class="project-grid">
+          <article class="proj-card" data-category="network" data-modal="p1">
+            <div class="proj-thumb card-teal">
+              <div class="bento-art">
+                <div class="art-lane">
+                  <span class="lane-tag tag-slate">TCP</span>
+                  <div class="pkt-row">
+                    <span class="pkt pkt-solid">SYN</span>
+                    <span class="pkt pkt-solid">ACK</span>
+                    <span class="pkt pkt-solid">SEQ</span>
+                  </div>
+                  <span class="lane-val">1.25 ms</span>
+                </div>
+                <div class="art-lane">
+                  <span class="lane-tag tag-coral">UDP</span>
+                  <div class="pkt-row">
+                    <span class="pkt pkt-fast">#01</span>
+                    <span class="pkt pkt-fast">#02</span>
+                    <span class="pkt pkt-fast">#03</span>
+                  </div>
+                  <span class="lane-val val-accent">0.60 ms ⚡</span>
+                </div>
+              </div>
+              <span class="proj-badge">Networking</span>
+            </div>
+            <div class="proj-body">
+              <h3>TCP vs. UDP Video Streaming</h3>
+              <p>600-frame 1080p socket streaming system comparing latency, jitter, and Wireshark flow control.</p>
+            </div>
+          </article>
+
+          <article class="proj-card" data-category="bigdata" data-modal="p2">
+            <div class="proj-thumb card-apricot">
+              <div class="bento-art">
+                <div class="bench-row">
+                  <div class="bench-meta"><span>Hadoop Disk</span><strong>9.5s</strong></div>
+                  <div class="bench-bar"><span class="fill-coral" style="width:92%"></span></div>
+                </div>
+                <div class="bench-row">
+                  <div class="bench-meta"><span>Spark Memory DAG</span><strong>2.6s</strong></div>
+                  <div class="bench-bar"><span class="fill-teal" style="width:28%"></span></div>
+                </div>
+                <div class="bench-pill">3.6× Faster In-Memory</div>
+              </div>
+              <span class="proj-badge">Big Data</span>
+            </div>
+            <div class="proj-body">
+              <h3>Hadoop vs. Spark Benchmark</h3>
+              <p>Word-counting across 60B–25MB corpora comparing Java MapReduce, Streaming, and PySpark DAGs.</p>
+            </div>
+          </article>
+
+          <article class="proj-card" data-category="ml" data-modal="p3">
+            <div class="proj-thumb card-saffron">
+              <div class="bento-art art-split">
+                <svg class="pose-svg" viewBox="0 0 80 86" width="68" height="74" aria-hidden="true">
+                  <line x1="40" y1="18" x2="40" y2="48" stroke="#1c1917" stroke-width="2.5"/>
+                  <line x1="40" y1="28" x2="16" y2="16" stroke="#2a9d8f" stroke-width="2.5"/>
+                  <line x1="40" y1="28" x2="64" y2="36" stroke="#e76f51" stroke-width="2.5"/>
+                  <line x1="40" y1="48" x2="25" y2="74" stroke="#1c1917" stroke-width="2.5"/>
+                  <line x1="40" y1="48" x2="55" y2="74" stroke="#1c1917" stroke-width="2.5"/>
+                  <circle cx="40" cy="14" r="6" fill="#f4a261" stroke="#1c1917" stroke-width="2"/>
+                  <circle cx="16" cy="16" r="4" fill="#2a9d8f" stroke="#1c1917" stroke-width="1.8"/>
+                  <circle cx="64" cy="36" r="4" fill="#e76f51" stroke="#1c1917" stroke-width="1.8"/>
+                  <circle cx="25" cy="74" r="4" fill="#e9c46a" stroke="#1c1917" stroke-width="1.8"/>
+                  <circle cx="55" cy="74" r="4" fill="#e9c46a" stroke="#1c1917" stroke-width="1.8"/>
+                </svg>
+                <div class="ml-stats">
+                  <div class="mini-cm">
+                    <i class="hit"></i><i></i><i></i><i></i>
+                    <i></i><i class="hit"></i><i></i><i></i>
+                    <i></i><i></i><i class="hit"></i><i></i>
+                    <i></i><i></i><i></i><i class="hit"></i>
+                  </div>
+                  <span class="acc-stamp">RF · 100% Acc</span>
+                </div>
+              </div>
+              <span class="proj-badge">Machine Learning</span>
+            </div>
+            <div class="proj-body">
+              <h3>Kinect 3D Posture Classification</h3>
+              <p>Spark MLlib Standalone pipeline reaching 100% test accuracy on 60-D skeletal joint coordinates.</p>
+            </div>
+          </article>
+
+          <article class="proj-card" data-category="bigdata" data-modal="p4">
+            <div class="proj-thumb card-coral">
+              <div class="bento-art art-flow">
+                <div class="flow-node node-saffron">
+                  <small>STAGE 1</small>
+                  <strong>Map (w, 1)</strong>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-node node-apricot">
+                  <small>STAGE 2</small>
+                  <strong>Group [1,1]</strong>
+                </div>
+                <span class="flow-arrow">→</span>
+                <div class="flow-node node-teal">
+                  <small>STAGE 3</small>
+                  <strong>Reduce Σ</strong>
+                </div>
+              </div>
+              <span class="proj-badge">Big Data</span>
+            </div>
+            <div class="proj-body">
+              <h3>Pure Python MapReduce Engine</h3>
+              <p>Zero-dependency Map, Shuffle/Group, and Reduce word-count engine written in standard Python.</p>
+            </div>
+          </article>
+
+          <article class="proj-card" data-category="network" data-modal="p5">
+            <div class="proj-thumb card-teal">
+              <div class="bento-art art-stack">
+                <div class="proto-step"><span class="p-dot d-saffron"></span><strong>DNS</strong><span>Fastly Anycast IP</span></div>
+                <div class="proto-step"><span class="p-dot d-apricot"></span><strong>TCP</strong><span>3-Way Handshake</span></div>
+                <div class="proto-step"><span class="p-dot d-teal"></span><strong>TLS 1.3</strong><span>HTTPS 200 OK</span></div>
+              </div>
+              <span class="proj-badge">Networking</span>
+            </div>
+            <div class="proj-body">
+              <h3>GitHub Pages Protocol Analysis</h3>
+              <p>End-to-end DNS, ICMP latency, traceroute, and TLS 1.3 packet inspection on Fastly CDN edges.</p>
+            </div>
+          </article>
+        </div>
+      </article>
+
+      <!-- TAB 4: CONTACT -->
+      <article class="page" data-page="contact">
+        <header class="page-head">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="page-title">Contact</h2>
+        </header>
+
+        <div class="campus-bento">
+          <div class="campus-info">
+            <span class="campus-tag">Campus Base</span>
+            <h3>XJTLU Entrepreneur College (Taicang)</h3>
+            <p>111 Taicang Avenue, Taicang, Suzhou, Jiangsu Province, China</p>
+            <p class="coords">31.458° N · 121.129° E · UTC+8</p>
+          </div>
+          <div class="radar-box" aria-hidden="true">
+            <div class="radar-ring r1"></div>
+            <div class="radar-ring r2"></div>
+            <div class="radar-pin"></div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+          <h3 class="sub-heading">Send a Quick Message</h3>
+          <div class="form-row">
+            <input type="text" name="sender" class="input-box" placeholder="Your Name" required>
+            <input type="email" name="email" class="input-box" placeholder="Your Email Address" required>
+          </div>
+          <textarea name="message" class="input-box area-box" placeholder="Write a message for Zimu Xie..." required></textarea>
+          <div class="form-foot">
+            <span class="form-hint" id="formHint">Direct email: hvycrdj@163.com</span>
+            <button type="submit" class="send-btn" id="sendBtn" disabled>
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2">
+                <line x1="22" y1="2" x2="11" y2="13"></line>
+                <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+              </svg>
+            </button>
+          </div>
+        </form>
+      </article>
+    </div>
+  </main>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <span class="eyebrow" id="modalCat">Category</span>
+      <h3 id="modalTitle">Project Title</h3>
+      <p id="modalDesc"></p>
+      <ul class="modal-points" id="modalPoints"></ul>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">Email copied to clipboard!</div>
+
+  <script src="main.js"></script>
+</body>
+</html>
